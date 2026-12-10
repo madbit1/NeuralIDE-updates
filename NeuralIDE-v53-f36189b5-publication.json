@@ -1,0 +1,59 @@
+{
+  "product": "NeuralIDE",
+  "version": "1.53.0",
+  "source_commit": "f36189b576e13eaa2a80e0b8408dc04e215d2266",
+  "android_publication": {
+    "source_commit": "f36189b576e13eaa2a80e0b8408dc04e215d2266",
+    "tag": "android-v53",
+    "asset": "NeuralIDE_v53_Update.apk",
+    "sha256": "60270c556c691ebb643366ad4267df4bf5cd5953d7739a998ebfd49531a1485a",
+    "bytes": 8236012,
+    "signer_sha256": "3700d96798ae44bfd0d1bbcc9ae93bbacfd0b42ba3a1b75b33192e5756fef4a4",
+    "public_feed_verified": true,
+    "public_download_verified": true,
+    "url": "https://github.com/madbit1/NeuralIDE-updates/releases/download/android-v53/NeuralIDE_v53_Update.apk",
+    "production_release_approved": false,
+    "phone_installation_verified": false
+  },
+  "android_app_feed": {
+    "checked_utc": "2026-12-10T19:41:30Z",
+    "exact_app_feed": "https://api.github.com/repos/madbit1/NeuralIDE-updates/releases?per_page=50",
+    "metadata_bytes": 92223,
+    "within_app_131072_limit": true,
+    "highest_eligible_build": 53,
+    "canonical_asset_url": "https://github.com/madbit1/NeuralIDE-updates/releases/download/android-v53/NeuralIDE_v53_Update.apk",
+    "github_digest_matches_verified_apk": true,
+    "available_as_update_from_build52": true,
+    "published_at": "2026-12-10T19:40:55Z",
+    "physical_phone_installation_verified": false
+  },
+  "public_native_packages": [
+    {
+      "filename": "NeuralIDE-Windows-x64-v53-f36189b5.zip",
+      "url": "https://raw.githubusercontent.com/madbit1/NeuralIDE-updates/68c2d8eff3323d7bd8eb0fb2bd98daead63e8945/NeuralIDE-Windows-x64-v53-f36189b5.zip",
+      "sha256": "d50424a5b68c8431f246157f5548b4c96c61b650272e1cab8a2c959e31450359",
+      "bytes": 36373316,
+      "anonymous_download_verified": true,
+      "inner_binary_and_source_verified": true
+    },
+    {
+      "filename": "NeuralIDE-Linux-x64-v53-f36189b5.tar.gz",
+      "url": "https://raw.githubusercontent.com/madbit1/NeuralIDE-updates/68c2d8eff3323d7bd8eb0fb2bd98daead63e8945/NeuralIDE-Linux-x64-v53-f36189b5.tar.gz",
+      "sha256": "66013851639d6255977439299ef30375a215392e8884bb2a7a787f052078df41",
+      "bytes": 52010034,
+      "anonymous_download_verified": true,
+      "inner_binary_and_source_verified": true
+    }
+  ],
+  "render_deployed_source": "421eaec4bf5f99c06180fc4b02e59ac041915c12",
+  "render_role": "bootstrap_contact_and_diagnostics",
+  "render_original_signed_identity_verified": true,
+  "macos_native_build": "deferred by owner",
+  "full_four_native_bundle_assembled": false,
+  "physical_phone_installation_verified": false,
+  "physical_windows_tested": false,
+  "simultaneous_nodes_acceptance_verified": false,
+  "conversational_student_serving_verified": false,
+  "generative_training_host_provisioned": false,
+  "nydx_live": false
+}
