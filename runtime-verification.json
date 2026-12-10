@@ -1,0 +1,11 @@
+{
+  "source_commit": "911fec2c529b514e72ccc373b1f90fbfc53ec51a",
+  "environment": "Windows CPython 3.12.10 / Wine 11 on Linux",
+  "physical_windows_tested": false,
+  "frozen_exe_headless_source_verified": true,
+  "frozen_exe_gui_opened_under_wine": true,
+  "window_title": "NeuralIDE v1.51.0 \u2022 911fec2c529b \u2014 Desktop Chat, Work & Node",
+  "gui_closed_normally": true,
+  "archive_extracted_native_backend_loaded_and_initialized": true,
+  "real_model_inference_tested": false
+}

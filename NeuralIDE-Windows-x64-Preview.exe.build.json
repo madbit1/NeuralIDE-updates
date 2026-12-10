@@ -1,0 +1,27 @@
+{
+  "format": "neuralide-local-device-build-v1",
+  "platform": "windows-x64",
+  "filename": "NeuralIDE-Windows-x64-Preview.exe",
+  "source_commit": "911fec2c529b514e72ccc373b1f90fbfc53ec51a",
+  "sha256": "1667439031efe4839c49201ad7caa319a9c093b283078b079b8688038378390e",
+  "production_release_approved": false,
+  "publisher_signature_verified": false,
+  "network_enrolled": false,
+  "nydx_live": false,
+  "build_environment": "Windows CPython 3.12.10 / Wine 11 on Linux",
+  "physical_windows_tested": false,
+  "regression_tests": {
+    "run": 229,
+    "skipped": 7,
+    "result": "PASS"
+  },
+  "executable_headless_source_verified": true,
+  "gui_opened_under_wine": true,
+  "packaged_native_backend_initialized": true,
+  "real_model_inference_tested": false,
+  "microsoft_runtime": {
+    "version": "14.44.35211",
+    "installer_sha256": "cc0ff0eb1dc3f5188ae6300faef32bf5beeba4bdd6e8e445a9184072096b713b",
+    "checksum_verified_against": "Microsoft official WinGet manifest"
+  }
+}

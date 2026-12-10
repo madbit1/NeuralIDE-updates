@@ -1,0 +1,15 @@
+{
+  "source_commit": "911fec2c529b514e72ccc373b1f90fbfc53ec51a",
+  "sha256": "1667439031efe4839c49201ad7caa319a9c093b283078b079b8688038378390e",
+  "bytes": 36798180,
+  "pe_machine": "AMD64",
+  "embedded_metadata_verified": true,
+  "packaged_msvc_runtime_entries": [
+    "llama_cpp\\lib\\msvcp140.dll",
+    "llama_cpp\\lib\\vcomp140.dll"
+  ],
+  "owner_key_wallet_model_files_packaged": false,
+  "build_environment": "Windows CPython 3.12.10 under Wine 11/Linux",
+  "physical_windows_tested": false,
+  "publisher_signature_verified": false
+}
