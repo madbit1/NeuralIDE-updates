@@ -1,0 +1,28 @@
+{
+  "source_commit": "e5d33f5cc51b1841a03860280ad9f81dfebfe0ab",
+  "version": "1.54.0",
+  "channel": "review",
+  "production_ready": false,
+  "fix": "fixed visible composer, Enter/Shift+Enter, animated Send/Stop and draft preservation",
+  "source_tests": 477,
+  "source_skipped": 11,
+  "native_ui_minimum_window_passed": true,
+  "android_signed_apk_built": false,
+  "mac_build_deferred": true,
+  "packages": [
+    {
+      "platform": "windows-x64",
+      "filename": "NeuralIDE-Windows-x64-v54-e5d33f5c-REVIEW.zip",
+      "sha256": "d7328b15a7d0db538d6ad8ab50090255d5c982fa5aab3586b5cfb376b177483b",
+      "bytes": 36408899,
+      "executable_sha256": "745f96138015e496601414b7d33bf6989d89156ed000e6aee2356c0c16e6e218"
+    },
+    {
+      "platform": "linux-x64",
+      "filename": "NeuralIDE-Linux-x64-v54-e5d33f5c-REVIEW.tar.gz",
+      "sha256": "f2b83a83baf86b01b94f3bab5ab985726e37dc1cb9d675d7392ec9ac0a812841",
+      "bytes": 52045552,
+      "executable_sha256": "f762f395ac5bc8e9081982bfd7a966d45b9adc1bd2dbedeaaf14b96cfe977242"
+    }
+  ]
+}
