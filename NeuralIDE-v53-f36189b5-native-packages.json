@@ -1,0 +1,27 @@
+{
+  "product": "NeuralIDE",
+  "version": "1.53.0",
+  "source_commit": "f36189b576e13eaa2a80e0b8408dc04e215d2266",
+  "channel": "preview",
+  "packages": [
+    {
+      "platform": "windows-x64",
+      "filename": "NeuralIDE-Windows-x64-v53-f36189b5.zip",
+      "bytes": 36373316,
+      "sha256": "d50424a5b68c8431f246157f5548b4c96c61b650272e1cab8a2c959e31450359"
+    },
+    {
+      "platform": "linux-x64",
+      "filename": "NeuralIDE-Linux-x64-v53-f36189b5.tar.gz",
+      "bytes": 52010034,
+      "sha256": "66013851639d6255977439299ef30375a215392e8884bb2a7a787f052078df41"
+    }
+  ],
+  "android_status_at_native_publication": "phone-held signing/build and independent publication pending; public app update remains v52",
+  "macos_native_build": "deferred by owner",
+  "render_deployed_source": "421eaec4bf5f99c06180fc4b02e59ac041915c12",
+  "all_platform_update_ready": false,
+  "publisher_signature_verified": false,
+  "physical_windows_tested": false,
+  "nydx_live": false
+}
