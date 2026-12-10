@@ -1,0 +1,25 @@
+{
+  "source_commit": "98ec004db24aafc193ad19ca0f4da2f52f161b78",
+  "version": "1.54.0",
+  "channel": "review",
+  "production_ready": false,
+  "android_signed_apk_built": false,
+  "mac_build_deferred": true,
+  "render_role": "unchanged signed bootstrap; not a training host",
+  "packages": [
+    {
+      "platform": "windows-x64",
+      "filename": "NeuralIDE-Windows-x64-v54-98ec004d-REVIEW.zip",
+      "sha256": "f376a1c727016f430e0ee106b069c804a2face1de8d003403877609a480bf557",
+      "bytes": 36407409,
+      "executable_sha256": "30c99102ee373aac84d080f8e5a1a55f6abed2c258f51fd84a1e0e804bb8fd9e"
+    },
+    {
+      "platform": "linux-x64",
+      "filename": "NeuralIDE-Linux-x64-v54-98ec004d-REVIEW.tar.gz",
+      "sha256": "37619ec3521e646718aaea4c2f9c07e4b44d38f713d9637ac8f72ccf03ee780f",
+      "bytes": 52045396,
+      "executable_sha256": "62b788e32369d00f5470b15a9a27bd5c5c8acb36f502b9fc32a611358681d2bb"
+    }
+  ]
+}
