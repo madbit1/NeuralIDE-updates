@@ -1,0 +1,46 @@
+{
+  "source_commit": "b3e55a3f9b576e20cbbc3a275c68cd1c9e11a028",
+  "version": "1.54.0",
+  "channel": "review",
+  "fix": "Windows CPU feature dispatch instead of AVX-512 requirement",
+  "source_unittest_passed": 487,
+  "source_pytest_passed": 4,
+  "windows_native_tests": 286,
+  "windows_skipped": 15,
+  "linux_native_tests": 286,
+  "linux_skipped": 8,
+  "linux_publisher_tests": 5,
+  "frozen_model_and_signed_task_and_stop_passed": [
+    "windows-x64",
+    "linux-x64"
+  ],
+  "windows_frozen_gui_passed": true,
+  "exact_source_gui_compiled_worker_setup_restart_passed": true,
+  "physical_windows_verified": false,
+  "android_signed_apk_built_for_this_source": false,
+  "mac_build_available": false,
+  "production_ready": false,
+  "packages": [
+    {
+      "platform": "windows-x64",
+      "source_commit": "b3e55a3f9b576e20cbbc3a275c68cd1c9e11a028",
+      "filename": "NeuralIDE-Windows-x64-v54-b3e55a3f-CPU-REVIEW.zip",
+      "sha256": "e1763abc8f9fb1667008a8703b8d971d762af936e598823d250c46834504fcf0",
+      "bytes": 38420378,
+      "executable_sha256": "5631e449b74a7f709c40dec03d09a0945a1a09e2259f810dad4df4dde4c1e892",
+      "channel": "review",
+      "production_ready": false,
+      "physical_windows_verified": false,
+      "actual_frozen_model_stop_setup_restart_checks_passed": true
+    },
+    {
+      "platform": "linux-x64",
+      "source_commit": "b3e55a3f9b576e20cbbc3a275c68cd1c9e11a028",
+      "filename": "NeuralIDE-Linux-x64-v54-b3e55a3f-REVIEW.tar.gz",
+      "sha256": "796cce0c16240b60f27e2b46a6c43d3da0f98028f0da7c6425b4550ae0bcc794",
+      "bytes": 52054017,
+      "executable_sha256": "7755332fecf0ae18055e27f81f4963f187c0c46f286c2b7a61fa963d33321ff9",
+      "production_ready": false
+    }
+  ]
+}
