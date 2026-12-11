@@ -1,0 +1,17 @@
+{
+  "format": "neuralide-local-device-build-v1",
+  "platform": "android-arm64",
+  "filename": "NeuralIDE-Android-arm64-debug.apk",
+  "source_commit": "ad9f37a6eb766ef55b90eafa771d62e81ecde6f2",
+  "sha256": "3dfc25ecf516a12249adaa15083c9a942d8f1daf29168455a8d55169bdbe880e",
+  "production_release_approved": false,
+  "publisher_signature_verified": false,
+  "network_enrolled": false,
+  "nydx_live": false,
+  "provenance": "Existing phone-built public APK, independently downloaded and cryptographically verified; no rebuild or re-signing.",
+  "apk_signature_verified": true,
+  "apk_signer_sha256": "3700d96798ae44bfd0d1bbcc9ae93bbacfd0b42ba3a1b75b33192e5756fef4a4",
+  "compiled_package_and_source_verified": true,
+  "public_apk_url": "https://github.com/madbit1/NeuralIDE-updates/releases/download/android-v55/NeuralIDE_v55_Update.apk",
+  "phone_installation_verified": false
+}

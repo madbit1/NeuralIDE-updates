@@ -1,0 +1,20 @@
+{
+  "source_commit": "ad9f37a6eb766ef55b90eafa771d62e81ecde6f2",
+  "filename": "NeuralIDE-Multidevice-v55-ad9f37a6-REVIEW.zip",
+  "sha256": "74f35051facb7b03cc1fb3e4b453e034c4777d7eccf6ab91aca686774399c964",
+  "bytes": 93552321,
+  "included_devices": [
+    "android-arm64",
+    "windows-x64",
+    "linux-x64"
+  ],
+  "not_included_devices": [
+    "macos-arm64"
+  ],
+  "archive_crc_and_embedded_hashes_verified": true,
+  "actual_selector_verified_for_all_included_devices": true,
+  "default_four_device_gate_refuses_missing_mac": true,
+  "android_uses_existing_public_signed_apk": true,
+  "production_release_approved": false,
+  "phone_installation_verified": false
+}

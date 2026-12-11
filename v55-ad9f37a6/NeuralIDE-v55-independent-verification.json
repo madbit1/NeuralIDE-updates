@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-11T15:13:06Z",
+  "source_commit": "ad9f37a6eb766ef55b90eafa771d62e81ecde6f2",
+  "version_name": "1.55.0",
+  "version_code": 55,
+  "bytes": 8236925,
+  "sha256": "3dfc25ecf516a12249adaa15083c9a942d8f1daf29168455a8d55169bdbe880e",
+  "signer_sha256": "3700d96798ae44bfd0d1bbcc9ae93bbacfd0b42ba3a1b75b33192e5756fef4a4",
+  "cryptographic_signature_verified": true,
+  "compiled_version_verified": true,
+  "debuggable": false,
+  "native_library_unchanged": true,
+  "plugin_asset_matches_reviewed_source": true,
+  "compiled_plugin_and_learning_classes_present": true,
+  "phone_installation_verified": false,
+  "published": true
+}

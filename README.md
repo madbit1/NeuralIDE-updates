@@ -1,3 +1,22 @@
+## Android55 PUBLIC and matching three-device installer
+
+Android55/ad9f37a6 is published through the normal in-app updater. The exact
+anonymous legacy50/current10 feeds select55; actual download/signature/source/
+version/plugin asset/DEX classes/native library independently verified.
+Canonical APK SHA2563dfc25ecf516a12249adaa15083c9a942d8f1daf29168455a8d55169bdbe880e.
+[Official Android update](https://github.com/madbit1/NeuralIDE-updates/releases/download/android-v55/NeuralIDE_v55_Update.apk).
+
+[Android/Windows/Linux installer](NeuralIDE-Multidevice-v55-ad9f37a6-REVIEW.zip)
+([verified hashes and scope](NeuralIDE-Multidevice-v55-ad9f37a6-REVIEW.json)).
+Includes all three verified native packages from ad9f37a6; Mac is explicitly
+excluded and the four-device default gate remains strict. Extract the bundle and
+use START_HERE.html/INSTALL_NEURALIDE.cmd/INSTALL_NEURALIDE.sh as appropriate.
+The Android installer opens the existing signed APK for user-controlled Android
+installation. The Windows/Linux desktop packages remain review builds. Physical
+installation/acceptance and shared learning/student/recovery/rewards remain separate.
+The exact generic Android APK and independent provenance receipt are under
+[v55-ad9f37a6](v55-ad9f37a6). They are copied bytes, not a new build or signing.
+
 ## v55 review — Plugins and learning displays
 
 Source `ad9f37a6eb766ef55b90eafa771d62e81ecde6f2`, version1.55.0.
