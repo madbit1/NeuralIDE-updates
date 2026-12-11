@@ -1,0 +1,33 @@
+{
+  "source_commit": "dd0b6750f40196b2f399b08a06a2855c231d61ad",
+  "version": "1.54.0",
+  "channel": "review",
+  "production_ready": false,
+  "fix": "compact Chat and actual persisted model setup check with visible named progress",
+  "source_tests": 482,
+  "source_skipped": 11,
+  "windows_native_tests": 280,
+  "windows_skipped": 15,
+  "linux_native_tests": 280,
+  "linux_skipped": 8,
+  "linux_publisher_tests": 5,
+  "actual_frozen_model_setup_restart_ui_passed": true,
+  "android_signed_apk_built": false,
+  "mac_build_deferred": true,
+  "packages": [
+    {
+      "platform": "windows-x64",
+      "filename": "NeuralIDE-Windows-x64-v54-dd0b6750-REVIEW.zip",
+      "sha256": "5729356339ed647283e32df5df25c0ce4008fb6d2b6b5f2df201bd2419c90fe7",
+      "bytes": 36412462,
+      "executable_sha256": "3516aaaa7d5b44ba4ea9115b0a1e7874f54e8022d9cc6d23ff7bd1b5614004cd"
+    },
+    {
+      "platform": "linux-x64",
+      "filename": "NeuralIDE-Linux-x64-v54-dd0b6750-REVIEW.tar.gz",
+      "sha256": "3673b8384011f152e7340cc196096a1b7f463ce06dfda8d25c35685ddb3c538b",
+      "bytes": 52050689,
+      "executable_sha256": "8f0c7d691bc4f0e676a150348c3f4da2deca7e4a49558953986dfd0cb5dfbc97"
+    }
+  ]
+}
