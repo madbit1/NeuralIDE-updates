@@ -1,0 +1,34 @@
+{
+  "source_commit": "a1631ea0c7a47aaabe6ed17f191c19fc5034c199",
+  "version": "1.54.0",
+  "channel": "review",
+  "production_ready": false,
+  "fix": "compact Chat, real setup check, byte-matched persisted reply check and visible setup progress",
+  "source_tests": 482,
+  "source_skipped": 11,
+  "windows_native_tests": 280,
+  "windows_skipped": 15,
+  "linux_native_tests": 280,
+  "linux_skipped": 8,
+  "linux_publisher_tests": 5,
+  "native_compact_and_restart_ui_passed": true,
+  "actual_frozen_model_setup_restart_ui_passed": true,
+  "android_signed_apk_built": false,
+  "mac_build_deferred": true,
+  "packages": [
+    {
+      "platform": "windows-x64",
+      "filename": "NeuralIDE-Windows-x64-v54-a1631ea0-REVIEW.zip",
+      "sha256": "e8edee6608a4ca3f89bdb852dd44ade2f89cee1290cc5a5c9c6a5aba1d5874f6",
+      "bytes": 36412601,
+      "executable_sha256": "022ce31e6b293081016154ff8afe6b2e6302d4ed0dd7cc085a03c2fc5b1f3b4d"
+    },
+    {
+      "platform": "linux-x64",
+      "filename": "NeuralIDE-Linux-x64-v54-a1631ea0-REVIEW.tar.gz",
+      "sha256": "bb9474276ea6609d44a747f89fe922b297b024bf53b04e3a680ad0dc28a9b78e",
+      "bytes": 52050255,
+      "executable_sha256": "6dafff151ed7fb486c0347fdd2eaa9c02c5be842c8acb407dafa64085fd8658c"
+    }
+  ]
+}
