@@ -1,0 +1,36 @@
+{
+  "source_commit": "ad9f37a6eb766ef55b90eafa771d62e81ecde6f2",
+  "version": "1.55.0",
+  "channel": "review",
+  "production_ready": false,
+  "windows_tests_run": 292,
+  "windows_tests_skipped": 15,
+  "linux_tests_run": 292,
+  "linux_tests_skipped": 8,
+  "linux_publisher_tests_run": 5,
+  "real_frozen_model_plugin_task_stop_passed": [
+    "windows-x64",
+    "linux-x64"
+  ],
+  "physical_windows_verified": false,
+  "android_apk_included": false,
+  "mac_build_available": false,
+  "packages": [
+    {
+      "platform": "windows-x64",
+      "filename": "NeuralIDE-Windows-x64-v55-ad9f37a6-REVIEW.zip",
+      "source_commit": "ad9f37a6eb766ef55b90eafa771d62e81ecde6f2",
+      "sha256": "c5709e7f215479c5d94d96682ca76f083a8e7ed26fd01f0c0ffcd51b30d359f5",
+      "bytes": 38439571,
+      "executable_sha256": "c5db450426cd7d953131033e14cc449392c36209cd1044c81f42fb037e0c4501"
+    },
+    {
+      "platform": "linux-x64",
+      "filename": "NeuralIDE-Linux-x64-v55-ad9f37a6-REVIEW.tar.gz",
+      "source_commit": "ad9f37a6eb766ef55b90eafa771d62e81ecde6f2",
+      "sha256": "b67252d44c91f26b1865d74280996922fdc67ec104f6533515c571ffbf05bf5f",
+      "bytes": 52077021,
+      "executable_sha256": "db44351af50551ba653dbac72f394b2d00b9ce6130df3c4166d080baca49ce98"
+    }
+  ]
+}

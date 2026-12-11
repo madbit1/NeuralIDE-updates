@@ -1,0 +1,18 @@
+{
+  "source_commit": "ad9f37a6eb766ef55b90eafa771d62e81ecde6f2",
+  "filename": "NeuralIDE-Desktop-Installer-v55-ad9f37a6-REVIEW.zip",
+  "bytes": 90504616,
+  "sha256": "d6bee38663f8e6cf49d1f885513b72340180af6c92770187f0198ab3a278586c",
+  "included_devices": [
+    "windows-x64",
+    "linux-x64"
+  ],
+  "not_included_devices": [
+    "android-arm64",
+    "macos-arm64"
+  ],
+  "archive_crc_and_embedded_executable_hashes_verified": true,
+  "actual_package_selector_verified": true,
+  "missing_targets_refused": true,
+  "production_ready": false
+}

@@ -1,3 +1,25 @@
+## v55 review — Plugins and learning displays
+
+Source `ad9f37a6eb766ef55b90eafa771d62e81ecde6f2`, version1.55.0.
+
+- [Windows x64 ZIP](NeuralIDE-Windows-x64-v55-ad9f37a6-REVIEW.zip)
+- [Linux x64 archive](NeuralIDE-Linux-x64-v55-ad9f37a6-REVIEW.tar.gz)
+- [Windows/Linux scoped installer](NeuralIDE-Desktop-Installer-v55-ad9f37a6-REVIEW.zip)
+- [Build and package hashes](NeuralIDE-v55-ad9f37a6-REVIEW.json)
+- [Installer verification and exclusions](NeuralIDE-Desktop-Installer-v55-ad9f37a6-REVIEW.json)
+
+Close the old window, extract and run. Existing data/models are reused. Plugins
+search/filter/install/menu tools prepare reviewable chat drafts. Learning labels
+separate verified facts from diagnostic test entries and unchanged model weights.
+Both actual executables passed real local model/plugin/signed task/Stop checks;
+Windows GUI and setup/restart passed under Wine, not a physical PC. Final source
+492unittest+4pytest PASS. No owner data or model weights included. Desktop packages
+are review builds without production publisher signing. Linux host compatibility
+is not universal. This installer includes only Windows/Linux; Android/Mac are
+explicitly absent. Android55 needs its own same-source, established-signer APK
+and actual updater publication. Render55 remains bootstrap, without durable
+shared AI/training or NYDX. Approved student/recovery/reward gates remain open.
+
 # NeuralIDE Windows v52 learning-evidence PREVIEW
 
 Source: a0b84a232ad2aca695c1dca14f94002789bab5f2.
