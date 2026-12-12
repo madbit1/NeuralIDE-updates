@@ -1,3 +1,10 @@
+## v57 prepared update
+
+Windows and Linux payloads use source45e92f9ce8e9f975d51da598c348e6318ba2e7cb.
+The desktop feed is activated after the same-source, original-signer Android57
+APK is published and verified. Existing wallets, identities, models and chats
+remain local. These development packages do not activate production NYDX.
+
 ## Desktop1.55.1 — installer update path
 
 Use INSTALL_NEURALIDE_DESKTOP_WINDOWS.ps1 on Windows or
