@@ -1,3 +1,19 @@
+## Desktop1.55.1 — installer update path
+
+Use INSTALL_NEURALIDE_DESKTOP_WINDOWS.ps1 on Windows or
+INSTALL_NEURALIDE_DESKTOP_LINUX.sh on Linux for the one-time bootstrap. These
+verify the immutable executable hash, keep existing application data, and add a
+NeuralIDE Desktop application shortcut. Close older v54/v55 windows and use the
+new shortcut. The native app now checks on startup and provides App updates >
+Check for updates > Download and install > Restart to finish. Unsent drafts and
+existing model/wallet/node/chat paths survive the restart. No privileged install,
+Python install on Windows, model re-download or Android/Termux rebuild is required.
+
+Android remains the existing published1.55.0/build55. Render55/protocol1 remains
+compatible. Mac native build unavailable. Desktop binaries are review builds;
+physical owner-device installation/automatic update acceptance is not claimed.
+This update does not train conversational weights or activate network rewards.
+
 ## Android55 PUBLIC and matching three-device installer
 
 Android55/ad9f37a6 is published through the normal in-app updater. The exact
