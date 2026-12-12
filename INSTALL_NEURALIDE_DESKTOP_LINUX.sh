@@ -2,9 +2,9 @@
 # One-time installer. Future updates use App updates inside the native app.
 set -eu
 umask 077
-SOURCE='03d7b530048601f26fde5853207597a666475a74'
-EXPECTED='c2960d62a2d73cd4e6fdeb3f787ca3f57fa0039448c59ac670ea01b32c252c34'
-URL='https://raw.githubusercontent.com/madbit1/NeuralIDE-updates/29c049193e1756d1bececbbf8dd6c521ad96bab9/linux-x64/NeuralIDE-Linux-x64-Preview'
+SOURCE='a992eb3d91b17c734a8f7ede758688d5efde5f92'
+EXPECTED='742ebc06362f7e894e567437049fbdc0c250573ee0595f369b42f2a759fa6f95'
+URL='https://raw.githubusercontent.com/madbit1/NeuralIDE-updates/5cf7430b8ae5e578d9d9f8eab9f3333f7a37a7c6/linux-x64/NeuralIDE-Linux-x64-Preview'
 VERSION_DIR="$HOME/.local/share/NeuralIDE/preview-apps/$SOURCE"
 for CHECK_PATH in "$HOME/.local/share/NeuralIDE" "$HOME/.local/share/NeuralIDE/preview-apps" "$VERSION_DIR" "$VERSION_DIR/NeuralIDE-Linux-x64-Preview" "$VERSION_DIR/installation.json"; do
     if [ -L "$CHECK_PATH" ]; then printf 'Linked installation path refused: %s\n' "$CHECK_PATH" >&2; exit 2; fi
@@ -37,6 +37,6 @@ fi
 if [ -L "$DESKTOP" ]; then printf 'Linked application shortcut refused.\n' >&2; exit 2; fi
 ESCAPED="$(printf '%s' "$TARGET" | sed -e 's/\\/\\\\/g' -e 's/"/\\"/g' -e 's/%/%%/g' -e 's/\$/\\$/g' -e 's/`/\\`/g')"
 printf '[Desktop Entry]\nType=Application\nName=NeuralIDE Desktop\nExec="%s"\nTerminal=false\nCategories=Development;\nX-NeuralIDE-Managed=true\n' "$ESCAPED" > "$DESKTOP"
-printf 'Installed NeuralIDE Desktop 1.55.1. Use the NeuralIDE Desktop application shortcut.\n'
+printf 'Installed NeuralIDE Desktop 1.56.0. Use the NeuralIDE Desktop application shortcut.\n'
 printf 'Close older windows. Existing models, chats, identity and wallet were preserved.\n'
 exec "$TARGET" "$@"
