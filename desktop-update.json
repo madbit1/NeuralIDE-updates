@@ -4,24 +4,24 @@
     "windows-x64": {
       "device": "windows-x64",
       "filename": "NeuralIDE-Windows-x64-Preview.exe",
-      "version": "1.57.0",
-      "source_commit": "45e92f9ce8e9f975d51da598c348e6318ba2e7cb",
-      "sha256": "41ad80fd93744743617aa48ca40afb0432034ca76b20ae24a31f5a41a9a59809",
-      "bytes": 38857074,
+      "version": "1.58.0",
+      "source_commit": "7983ed377455b2d01a0d534464b8684501d09b3e",
+      "sha256": "a4c6b6025ff018a3708e91ce17be1d3bbb4a1ef6d24179788c0b0fff1314a3f4",
+      "bytes": 38864236,
       "channel": "review",
-      "binary_commit": "b913d2843f24f7fb2776b4d3719b494418782b2a",
-      "url": "https://raw.githubusercontent.com/madbit1/NeuralIDE-updates/b913d2843f24f7fb2776b4d3719b494418782b2a/windows-x64/NeuralIDE-Windows-x64-Preview.exe"
+      "binary_commit": "638cd96952e6568b3c442c549d95e04ebfaf7e10",
+      "url": "https://raw.githubusercontent.com/madbit1/NeuralIDE-updates/638cd96952e6568b3c442c549d95e04ebfaf7e10/windows-x64/NeuralIDE-Windows-x64-Preview.exe"
     },
     "linux-x64": {
       "device": "linux-x64",
       "filename": "NeuralIDE-Linux-x64-Preview",
-      "version": "1.57.0",
-      "source_commit": "45e92f9ce8e9f975d51da598c348e6318ba2e7cb",
-      "sha256": "d65c1a5823829baf5147966b70defca2ec74bbd2a8e55313cbaf18b5cdcf9293",
-      "bytes": 52629776,
+      "version": "1.58.0",
+      "source_commit": "7983ed377455b2d01a0d534464b8684501d09b3e",
+      "sha256": "789359b3afd01b3cae827feb4f55cc9a852a1a242a6b3f24b91515bffc6a0759",
+      "bytes": 52638320,
       "channel": "review",
-      "binary_commit": "b913d2843f24f7fb2776b4d3719b494418782b2a",
-      "url": "https://raw.githubusercontent.com/madbit1/NeuralIDE-updates/b913d2843f24f7fb2776b4d3719b494418782b2a/linux-x64/NeuralIDE-Linux-x64-Preview"
+      "binary_commit": "638cd96952e6568b3c442c549d95e04ebfaf7e10",
+      "url": "https://raw.githubusercontent.com/madbit1/NeuralIDE-updates/638cd96952e6568b3c442c549d95e04ebfaf7e10/linux-x64/NeuralIDE-Linux-x64-Preview"
     }
   }
 }

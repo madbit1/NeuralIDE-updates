@@ -2,9 +2,9 @@
 & {
     $ErrorActionPreference = 'Stop'
     [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
-    $Source = '45e92f9ce8e9f975d51da598c348e6318ba2e7cb'
-    $Expected = '41ad80fd93744743617aa48ca40afb0432034ca76b20ae24a31f5a41a9a59809'
-    $Url = 'https://raw.githubusercontent.com/madbit1/NeuralIDE-updates/b913d2843f24f7fb2776b4d3719b494418782b2a/windows-x64/NeuralIDE-Windows-x64-Preview.exe'
+    $Source = '7983ed377455b2d01a0d534464b8684501d09b3e'
+    $Expected = 'a4c6b6025ff018a3708e91ce17be1d3bbb4a1ef6d24179788c0b0fff1314a3f4'
+    $Url = 'https://raw.githubusercontent.com/madbit1/NeuralIDE-updates/638cd96952e6568b3c442c549d95e04ebfaf7e10/windows-x64/NeuralIDE-Windows-x64-Preview.exe'
     $InstallRoot = Join-Path $env:LOCALAPPDATA 'NeuralIDE\PreviewApps'
     $VersionFolder = Join-Path $InstallRoot $Source
     foreach ($CheckPath in @((Split-Path $InstallRoot), $InstallRoot, $VersionFolder)) {
@@ -51,7 +51,7 @@
         if (Test-Path -LiteralPath $ShortcutPath) {
             $Previous = $Shell.CreateShortcut($ShortcutPath)
             if (!$Previous.TargetPath.StartsWith($InstallRoot + '\', [StringComparison]::OrdinalIgnoreCase)) {
-                $ShortcutPath = Join-Path $Folder ('NeuralIDE Desktop 1.57.0 ' + $Source.Substring(0,8) + '.lnk')
+                $ShortcutPath = Join-Path $Folder ('NeuralIDE Desktop 1.58.0 ' + $Source.Substring(0,8) + '.lnk')
             }
         }
         $Shortcut = $Shell.CreateShortcut($ShortcutPath)
@@ -60,7 +60,7 @@
         $Shortcut.Description = 'NeuralIDE desktop with built-in App updates'
         $Shortcut.Save()
     }
-    Write-Host 'Installed NeuralIDE Desktop 1.57.0. Use the NeuralIDE Desktop shortcut.'
+    Write-Host 'Installed NeuralIDE Desktop 1.58.0. Use the NeuralIDE Desktop shortcut.'
     Write-Host 'Close any older NeuralIDE windows. Models, chat, node identity and wallet were preserved.'
     Start-Process -FilePath $Executable -WorkingDirectory $VersionFolder
 }
