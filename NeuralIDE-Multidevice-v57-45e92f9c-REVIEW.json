@@ -1,0 +1,18 @@
+{
+  "file": "NeuralIDE-Multidevice-v57-45e92f9c-REVIEW.zip",
+  "bytes": 93667810,
+  "sha256": "3dbb8364083192fdfbf5022c2a93f37cae87069781fd00afd4ca0715180295cb",
+  "source_commit": "45e92f9ce8e9f975d51da598c348e6318ba2e7cb",
+  "verified_devices": [
+    "android-arm64",
+    "windows-x64",
+    "linux-x64"
+  ],
+  "excluded_devices": [
+    "macos-arm64"
+  ],
+  "zip_crc_verified": true,
+  "all_package_hashes_verified": true,
+  "physical_installation_verified": false,
+  "production_release_approved": false
+}
