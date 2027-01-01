@@ -1,11 +1,11 @@
 {
-  "authority_sig": "f86f3fe9544557301b3c104d253db7b541a5e8fd085bccbf59e5ae51d708d2ce55723d4f4778f73879865feb69961592a65432573b1c99ea5c4efc8cced98c0e",
+  "authority_sig": "3f73ccc29a4bb9825a4930707f7105c562633772560e5ea7e87d00ef435f72d66ba7d5d81b0e576b517735d1264fb8551eb3eb06f084760e161f4a076e8f660e",
   "build": 147,
-  "built_utc": "2027-01-01 19:27 UTC",
-  "bytes": 3854974,
+  "built_utc": "2027-01-01 19:30 UTC",
+  "bytes": 3855057,
   "format": "neuralide-source-updates-v1",
-  "sha256": "273f55a5a4aaf30e7b93493eb2f19d9dac5bf1e9398948565365d61a4305806f",
-  "source_commit": "c231ffbfbddc730e4e1a9625595a5beb61f4c40b",
-  "url": "https://raw.githubusercontent.com/madbit1/NeuralIDE-updates/e4b6e773697247c4a36466b4745932e28057fc3f/source-updates/c231ffbfbddc730e4e1a9625595a5beb61f4c40b/pc-payload.zip",
+  "sha256": "37861565b5397575f9f36fc791e8f219b5dc0e6240f594f607429c0ed67eb7f4",
+  "source_commit": "c93349bf696c77881a725622bf51af6dde018a73",
+  "url": "https://raw.githubusercontent.com/madbit1/NeuralIDE-updates/f3b1beafe509d7a2cfce7671f15db76a534cded8/source-updates/c93349bf696c77881a725622bf51af6dde018a73/pc-payload.zip",
   "version": "1.147.0"
 }
