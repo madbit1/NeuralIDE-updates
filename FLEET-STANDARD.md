@@ -194,7 +194,7 @@ devault add <Project>/<DEVICE>-<artifact> --file <path> --kind file \
   the off-machine backup — nothing else is needed for the artifact to
   survive a dead device.
 - An auto-import folder (`devault watch`) also picks up files named
-  `*-backup-*`, `*.nydxvault`, `*.age.enc`, `identity-seed.txt` — writing
+  `*-backup-*`, `*.age.enc`, `identity-seed.txt` and the fleet's own backup artifact extension — writing
   a backup into a watched folder vaults it with no call at all.
 - Restore is first-class: `devault get <name> --out <path>` writes the
   exact bytes back. Recovery flows should offer "pull from devault".
